@@ -1,4 +1,4 @@
-# FoxMonitoring
+# Repository FoxMonitoring_Temperature_Activity
 This respository contains the data files and scripts to reproduce analyses and figures for Shapiro et al. "Potential for real-time health and welfare monitoring in red foxes"
 
 Begin by downloading and unzipping the StartingFiles.FoxMonitoring.zip folder. 
